@@ -1,0 +1,176 @@
+Source,Target,Type,Weight,Edge_kind
+TBX21,EP300,Undirected,0.476,Epigenomic–Transcriptomic
+TBX21,IL13,Undirected,0.435,Transcriptomic–Transcriptomic
+TBX21,STAT4,Undirected,0.669,Transcriptomic–Transcriptomic
+TBX21,STAT1,Undirected,0.874,Transcriptomic–Transcriptomic
+TBX21,GATA3,Undirected,0.978,Epigenomic–Transcriptomic
+TBX21,TNF,Undirected,0.774,Transcriptomic–Transcriptomic
+EP300,GZMB,Undirected,0.512,Epigenomic–Transcriptomic
+EP300,AGO2,Undirected,0.518,Epigenomic–Transcriptomic
+EP300,TGFB1,Undirected,0.422,Epigenomic–Transcriptomic
+EP300,NR3C1,Undirected,0.98,Involves a gene of both layers
+EP300,IL1B,Undirected,0.457,Epigenomic–Transcriptomic
+EP300,USP24,Undirected,0.476,Epigenomic–Transcriptomic
+EP300,CXCL8,Undirected,0.457,Epigenomic–Transcriptomic
+EP300,EEF1A1,Undirected,0.466,Epigenomic–Epigenomic
+EP300,PAX5,Undirected,0.809,Epigenomic–Epigenomic
+EP300,STAT4,Undirected,0.901,Epigenomic–Transcriptomic
+EP300,ETS2,Undirected,0.904,Epigenomic–Epigenomic
+EP300,STAT1,Undirected,1.0,Epigenomic–Transcriptomic
+EP300,PLA2G4A,Undirected,0.456,Epigenomic–Epigenomic
+EP300,HDAC6,Undirected,0.995,Epigenomic–Transcriptomic
+EP300,ELK1,Undirected,0.471,Epigenomic–Epigenomic
+EP300,GATA3,Undirected,0.803,Epigenomic–Epigenomic
+EP300,CREB1,Undirected,1.0,Epigenomic–Epigenomic
+EP300,TNF,Undirected,0.468,Epigenomic–Transcriptomic
+EP300,TXNRD1,Undirected,0.518,Epigenomic–Transcriptomic
+EP300,TRERF1,Undirected,0.467,Epigenomic–Epigenomic
+EP300,AKT1,Undirected,0.999,Epigenomic–Epigenomic
+IL13,IL1B,Undirected,0.43,Transcriptomic–Transcriptomic
+IL13,IL18,Undirected,0.5,Epigenomic–Transcriptomic
+IL13,ALOX15,Undirected,0.424,Epigenomic–Transcriptomic
+IL13,CXCL8,Undirected,0.414,Transcriptomic–Transcriptomic
+IL13,STAT1,Undirected,0.5,Transcriptomic–Transcriptomic
+IL13,JAK2,Undirected,0.65,Transcriptomic–Transcriptomic
+IL13,IL4R,Undirected,0.996,Transcriptomic–Transcriptomic
+IL13,IL6,Undirected,0.904,Transcriptomic–Transcriptomic
+IL13,TNF,Undirected,0.421,Transcriptomic–Transcriptomic
+STAT4,IL23A,Undirected,0.526,Transcriptomic–Transcriptomic
+STAT4,IL10RB,Undirected,0.521,Transcriptomic–Transcriptomic
+STAT4,STAT1,Undirected,0.974,Transcriptomic–Transcriptomic
+STAT4,JAK2,Undirected,0.968,Transcriptomic–Transcriptomic
+STAT1,NR3C1,Undirected,0.628,Involves a gene of both layers
+STAT1,IL10RB,Undirected,0.907,Transcriptomic–Transcriptomic
+STAT1,PDGFB,Undirected,0.5,Epigenomic–Transcriptomic
+STAT1,JAK2,Undirected,0.999,Transcriptomic–Transcriptomic
+STAT1,IL4R,Undirected,0.679,Transcriptomic–Transcriptomic
+STAT1,IL6,Undirected,0.63,Transcriptomic–Transcriptomic
+STAT1,AKT1,Undirected,0.452,Epigenomic–Transcriptomic
+GATA3,LHX1,Undirected,0.75,Epigenomic–Epigenomic
+TNF,AGO2,Undirected,0.817,Transcriptomic–Transcriptomic
+TNF,IL1B,Undirected,0.742,Transcriptomic–Transcriptomic
+TNF,IL18,Undirected,0.414,Epigenomic–Transcriptomic
+TNF,CXCL8,Undirected,0.906,Transcriptomic–Transcriptomic
+TNF,RPL10A,Undirected,0.524,Transcriptomic–Transcriptomic
+TNF,IL6,Undirected,0.761,Transcriptomic–Transcriptomic
+TNF,AKT1,Undirected,0.478,Epigenomic–Transcriptomic
+TNF,CCL4,Undirected,0.598,Transcriptomic–Transcriptomic
+TNF,AP2B1,Undirected,0.524,Epigenomic–Transcriptomic
+GZMB,CREB1,Undirected,0.5,Epigenomic–Transcriptomic
+CREB1,AGO2,Undirected,0.541,Epigenomic–Transcriptomic
+CREB1,NR3C1,Undirected,0.818,Involves a gene of both layers
+CREB1,PER1,Undirected,0.9,Epigenomic–Transcriptomic
+CREB1,DNMT3B,Undirected,0.457,Epigenomic–Transcriptomic
+CREB1,SGK1,Undirected,0.859,Epigenomic–Transcriptomic
+CREB1,C5orf24,Undirected,0.497,Epigenomic–Transcriptomic
+CREB1,IL6,Undirected,0.798,Epigenomic–Transcriptomic
+CREB1,BDNF,Undirected,0.491,Involves a gene of both layers
+CREB1,AKT1,Undirected,0.945,Epigenomic–Epigenomic
+AGO2,CHRAC1,Undirected,0.488,Transcriptomic–Transcriptomic
+AGO2,ESCO1,Undirected,0.474,Transcriptomic–Transcriptomic
+AGO2,CSRNP1,Undirected,0.476,Transcriptomic–Transcriptomic
+AGO2,KMT5B,Undirected,0.472,Transcriptomic–Transcriptomic
+AGO2,PTTG1IP,Undirected,0.457,Epigenomic–Transcriptomic
+AGO2,EEF1A1,Undirected,0.474,Epigenomic–Transcriptomic
+AGO2,HSPD1,Undirected,0.502,Transcriptomic–Transcriptomic
+AGO2,SGK1,Undirected,0.457,Transcriptomic–Transcriptomic
+AGO2,ZNF644,Undirected,0.825,Transcriptomic–Transcriptomic
+AGO2,ANKRD13C,Undirected,0.471,Transcriptomic–Transcriptomic
+AGO2,PARD6B,Undirected,0.467,Transcriptomic–Transcriptomic
+AGO2,C1orf50,Undirected,0.473,Transcriptomic–Transcriptomic
+AGO2,RPL10A,Undirected,0.491,Transcriptomic–Transcriptomic
+AGO2,SENP7,Undirected,0.459,Involves a gene of both layers
+AGO2,DSCAM,Undirected,0.476,Transcriptomic–Transcriptomic
+AGO2,EIF4B,Undirected,0.48,Transcriptomic–Transcriptomic
+AGO2,IMPA1,Undirected,0.597,Epigenomic–Transcriptomic
+AGO2,BDNF,Undirected,0.456,Involves a gene of both layers
+AGO2,TXNRD1,Undirected,0.488,Transcriptomic–Transcriptomic
+AGO2,DICER1,Undirected,1.0,Transcriptomic–Transcriptomic
+AGO2,FKBP5,Undirected,0.798,Involves a gene of both layers
+AGO2,AP2B1,Undirected,0.507,Epigenomic–Transcriptomic
+AGO2,IGF1R,Undirected,0.473,Transcriptomic–Transcriptomic
+EEF1A1,MAGEA1,Undirected,0.577,Epigenomic–Transcriptomic
+EEF1A1,RPL39,Undirected,0.998,Epigenomic–Transcriptomic
+EEF1A1,SGK1,Undirected,0.69,Epigenomic–Transcriptomic
+EEF1A1,RPL10A,Undirected,0.995,Epigenomic–Transcriptomic
+EEF1A1,RPL14,Undirected,0.988,Epigenomic–Epigenomic
+EEF1A1,AKT1,Undirected,0.687,Epigenomic–Epigenomic
+HSPD1,NR3C1,Undirected,0.789,Involves a gene of both layers
+HSPD1,DICER1,Undirected,0.501,Transcriptomic–Transcriptomic
+SGK1,NR3C1,Undirected,0.48,Involves a gene of both layers
+SGK1,TSC22D3,Undirected,0.905,Transcriptomic–Transcriptomic
+SGK1,FKBP5,Undirected,0.637,Involves a gene of both layers
+RPL10A,RPL39,Undirected,0.997,Transcriptomic–Transcriptomic
+RPL10A,RPL14,Undirected,1.0,Epigenomic–Transcriptomic
+RPL10A,DICER1,Undirected,0.557,Transcriptomic–Transcriptomic
+BDNF,MET,Undirected,0.662,Involves a gene of both layers
+BDNF,IGF1R,Undirected,0.65,Involves a gene of both layers
+DICER1,RPL14,Undirected,0.652,Epigenomic–Transcriptomic
+DICER1,FKBP5,Undirected,0.482,Involves a gene of both layers
+FKBP5,NR3C1,Undirected,0.948,Involves a gene of both layers
+FKBP5,PINK1,Undirected,0.9,Involves a gene of both layers
+FKBP5,USP49,Undirected,0.889,Involves a gene of both layers
+FKBP5,AKT1,Undirected,0.92,Involves a gene of both layers
+AP2B1,VPS41,Undirected,0.736,Epigenomic–Epigenomic
+AP2B1,CYP2C8,Undirected,0.447,Epigenomic–Transcriptomic
+IGF1R,PDGFB,Undirected,0.65,Epigenomic–Transcriptomic
+IGF1R,KL,Undirected,0.9,Epigenomic–Transcriptomic
+IGF1R,JAK2,Undirected,0.943,Transcriptomic–Transcriptomic
+IGF1R,AKT1,Undirected,0.671,Epigenomic–Transcriptomic
+IGF1R,ITCH,Undirected,0.664,Transcriptomic–Transcriptomic
+TGFB1,IL23A,Undirected,0.421,Transcriptomic–Transcriptomic
+TGFB1,TGFB3,Undirected,0.9,Transcriptomic–Transcriptomic
+TGFB1,TGFB2,Undirected,0.982,Transcriptomic–Transcriptomic
+TGFB1,IL6,Undirected,0.421,Transcriptomic–Transcriptomic
+IL23A,JAK2,Undirected,0.992,Transcriptomic–Transcriptomic
+IL23A,IL4R,Undirected,0.734,Transcriptomic–Transcriptomic
+IL23A,IL6,Undirected,0.424,Transcriptomic–Transcriptomic
+TGFB3,TGFB2,Undirected,0.904,Transcriptomic–Transcriptomic
+IL6,IL1B,Undirected,0.848,Transcriptomic–Transcriptomic
+IL6,IL18,Undirected,0.4,Epigenomic–Transcriptomic
+IL6,CXCL3,Undirected,0.639,Transcriptomic–Transcriptomic
+IL6,CXCL8,Undirected,0.63,Transcriptomic–Transcriptomic
+IL6,JAK2,Undirected,0.901,Transcriptomic–Transcriptomic
+IL6,IL4R,Undirected,0.681,Transcriptomic–Transcriptomic
+IL6,CCL4,Undirected,0.474,Transcriptomic–Transcriptomic
+JAK2,MET,Undirected,0.9,Epigenomic–Transcriptomic
+JAK2,PDGFB,Undirected,0.9,Epigenomic–Transcriptomic
+JAK2,HDAC6,Undirected,0.475,Transcriptomic–Transcriptomic
+JAK2,IL4R,Undirected,0.966,Transcriptomic–Transcriptomic
+NR3C1,DYNC1H1,Undirected,0.421,Involves a gene of both layers
+NR3C1,ETS2,Undirected,0.482,Involves a gene of both layers
+NR3C1,HDAC6,Undirected,0.469,Involves a gene of both layers
+NR3C1,USP49,Undirected,0.47,Involves a gene of both layers
+NR3C1,AKT1,Undirected,0.515,Involves a gene of both layers
+DYNC1H1,HDAC6,Undirected,0.769,Epigenomic–Transcriptomic
+HDAC6,AKT1,Undirected,0.494,Epigenomic–Transcriptomic
+HDAC6,ITCH,Undirected,0.468,Transcriptomic–Transcriptomic
+USP49,TRERF1,Undirected,0.424,Epigenomic–Epigenomic
+AKT1,PINK1,Undirected,0.476,Epigenomic–Transcriptomic
+AKT1,TBC1D4,Undirected,0.977,Epigenomic–Transcriptomic
+AKT1,ITCH,Undirected,0.476,Epigenomic–Transcriptomic
+GSTM2,GSTM1,Undirected,1.0,Transcriptomic–Transcriptomic
+GSTM2,CYP2C8,Undirected,0.651,Transcriptomic–Transcriptomic
+GSTM1,CYP2C8,Undirected,0.651,Transcriptomic–Transcriptomic
+CYP2C8,ALOX15,Undirected,0.901,Epigenomic–Transcriptomic
+CYP2C8,PLA2G1B,Undirected,0.659,Epigenomic–Transcriptomic
+CYP2C8,PLA2G4A,Undirected,0.661,Epigenomic–Transcriptomic
+CYP2C8,PLA2G4B,Undirected,0.65,Epigenomic–Transcriptomic
+SPTLC1,PSPH,Undirected,0.81,Epigenomic–Transcriptomic
+IL1B,IL18,Undirected,0.755,Epigenomic–Transcriptomic
+IL1B,CXCL3,Undirected,0.401,Transcriptomic–Transcriptomic
+IL1B,CXCL8,Undirected,0.837,Transcriptomic–Transcriptomic
+IL1B,CCL4,Undirected,0.545,Transcriptomic–Transcriptomic
+CXCL8,IL18,Undirected,0.421,Epigenomic–Transcriptomic
+CXCL8,CXCL3,Undirected,0.786,Transcriptomic–Transcriptomic
+CXCL8,F2R,Undirected,0.65,Transcriptomic–Transcriptomic
+CXCL8,CCL4,Undirected,0.578,Transcriptomic–Transcriptomic
+PLA2G4A,ALOX15,Undirected,0.651,Epigenomic–Epigenomic
+PLA2G4A,PLA2G4B,Undirected,0.45,Epigenomic–Epigenomic
+IL18,CCL4,Undirected,0.419,Epigenomic–Transcriptomic
+CXCL3,CCL4,Undirected,0.579,Transcriptomic–Transcriptomic
+TNFRSF10B,ITCH,Undirected,0.457,Transcriptomic–Transcriptomic
+ALOX15,PLA2G1B,Undirected,0.65,Epigenomic–Epigenomic
+ALOX15,PLA2G4B,Undirected,0.651,Epigenomic–Epigenomic
+MET,PDGFB,Undirected,0.654,Epigenomic–Epigenomic
+RPL39,RPL14,Undirected,0.999,Epigenomic–Transcriptomic

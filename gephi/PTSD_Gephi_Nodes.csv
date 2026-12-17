@@ -1,0 +1,83 @@
+Id,Label,Type,Module,Module_group,Hub,Degree,WeightedDegree,Betweenness,Closeness_LCC,Eigenvector,Changes,Studies
+AKT1,AKT1,Epigenomic,M1,M1,Yes,12,8.09,0.0849,0.4463,0.224,Meth:Hypermethylated,Hammamieh 2017
+C5orf24,C5orf24,Transcriptomic,M1,M1,No,1,0.497,0.0,0.3211,0.0234,Expr:Upregulated,Rusch 2019
+CREB1,CREB1,Epigenomic,M1,M1,Yes,11,7.806,0.1022,0.4702,0.1945,Meth:Hypermethylated,Hammamieh 2017
+DNMT3B,DNMT3B,Transcriptomic,M1,M1,No,1,0.457,0.0,0.3211,0.0234,Expr:Upregulated,Guardado 2015
+DYNC1H1,DYNC1H1,Epigenomic,M1,M1,No,2,1.19,0.0,0.305,0.0375,Meth:Hypomethylated,Montalvo-Ortiz 2022
+ELK1,ELK1,Epigenomic,M1,M1,No,1,0.471,0.0,0.3559,0.0428,Meth:Hypomethylated,Hammamieh 2017
+EP300,EP300,Epigenomic,M1,M1,Yes,22,14.555,0.3461,0.5486,0.3553,Meth:Hypomethylated,van der Wal 2020
+ETS2,ETS2,Epigenomic,M1,M1,No,2,1.386,0.0,0.3674,0.0654,Meth:Hypermethylated,Hammamieh 2017
+FKBP5,FKBP5,Both,M1,M1,No,7,5.574,0.0223,0.3911,0.1121,Expr:Downregulated; Meth:Hypermethylated,Kang 2019; van Zuiden 2011
+GZMB,GZMB,Transcriptomic,M1,M1,No,2,1.012,0.0,0.3709,0.0662,Expr:Upregulated,Bam 2016
+HDAC6,HDAC6,Transcriptomic,M1,M1,No,6,3.67,0.0203,0.4031,0.1238,Expr:Upregulated,Guardado 2015
+ITCH,ITCH,Transcriptomic,M1,M1,No,4,2.065,0.0245,0.3435,0.0551,Expr:Downregulated,Guardado 2015
+NR3C1,NR3C1,Both,M1,M1,No,11,7.0,0.0488,0.4225,0.1877,Expr:Downregulated; Meth:Hypomethylated,Logue 2015; Yehuda 2015
+PAX5,PAX5,Epigenomic,M1,M1,No,1,0.809,0.0,0.3559,0.0428,Meth:Hypermethylated,Hammamieh 2017
+PER1,PER1,Transcriptomic,M1,M1,No,1,0.9,0.0,0.3211,0.0234,Expr:Downregulated,Guardado 2015
+PINK1,PINK1,Transcriptomic,M1,M1,No,2,1.376,0.0,0.3347,0.0404,Expr:Downregulated,Tylee 2015
+SGK1,SGK1,Transcriptomic,M1,M1,No,6,4.028,0.0285,0.399,0.1088,Expr:Upregulated,van Zuiden 2011
+TBC1D4,TBC1D4,Transcriptomic,M1,M1,No,1,0.977,0.0,0.3098,0.027,Expr:Downregulated,Tylee 2015
+TNFRSF10B,TNFRSF10B,Transcriptomic,M1,M1,No,1,0.457,0.0,0.2565,0.0066,Expr:Upregulated,Hollifield 2013
+TRERF1,TRERF1,Epigenomic,M1,M1,No,2,0.891,0.0036,0.3607,0.0478,Meth:Hypermethylated,Hammamieh 2017
+TSC22D3,TSC22D3,Transcriptomic,M1,M1,No,1,0.905,0.0,0.2862,0.0131,Expr:Upregulated,van Zuiden 2011
+TXNRD1,TXNRD1,Transcriptomic,M1,M1,No,2,1.006,0.0,0.4031,0.074,Expr:Upregulated,Logue 2015
+USP24,USP24,Transcriptomic,M1,M1,No,1,0.476,0.0,0.3559,0.0428,Expr:Downregulated,Mehta 2018
+USP49,USP49,Epigenomic,M1,M1,No,3,1.783,0.0012,0.3264,0.0418,Meth:Hypermethylated,Mehta 2018
+AGO2,AGO2,Transcriptomic,M2,M2,Yes,26,14.137,0.3842,0.5338,0.2592,Expr:Downregulated,Bam 2017
+ANKRD13C,ANKRD13C,Transcriptomic,M2,M2,No,1,0.471,0.0,0.3496,0.0312,Expr:Upregulated,Rusch 2019
+C1orf50,C1orf50,Transcriptomic,M2,M2,No,1,0.473,0.0,0.3496,0.0312,Expr:Downregulated,Tylee 2015
+CHRAC1,CHRAC1,Transcriptomic,M2,M2,No,1,0.488,0.0,0.3496,0.0312,Expr:Downregulated,Mehta 2018
+CSRNP1,CSRNP1,Transcriptomic,M2,M2,No,1,0.476,0.0,0.3496,0.0312,Expr:Downregulated,Bam 2016
+DICER1,DICER1,Transcriptomic,M2,M2,No,5,3.192,0.005,0.3692,0.0691,Expr:Downregulated,Bam 2017
+DSCAM,DSCAM,Transcriptomic,M2,M2,No,1,0.476,0.0,0.3496,0.0312,Expr:Downregulated,Logue 2015
+EEF1A1,EEF1A1,Epigenomic,M2,M2,No,8,5.875,0.0595,0.4341,0.137,Meth:Hypermethylated,Mehta 2018
+EIF4B,EIF4B,Transcriptomic,M2,M2,No,1,0.48,0.0,0.3496,0.0312,Expr:Downregulated,Tylee 2015
+ESCO1,ESCO1,Transcriptomic,M2,M2,No,1,0.474,0.0,0.3496,0.0312,Expr:Upregulated,Rusch 2019
+HSPD1,HSPD1,Transcriptomic,M2,M2,No,3,1.792,0.0026,0.3726,0.0621,Expr:Downregulated,Guardado 2015
+IMPA1,IMPA1,Epigenomic,M2,M2,No,1,0.597,0.0,0.3496,0.0312,Meth:Hypermethylated,van der Wal 2020
+KMT5B,KMT5B,Transcriptomic,M2,M2,No,1,0.472,0.0,0.3496,0.0312,Expr:Downregulated,Glatt 2013
+MAGEA1,MAGEA1,Transcriptomic,M2,M2,No,1,0.577,0.0,0.3038,0.0165,Expr:Downregulated,Tylee 2015
+PARD6B,PARD6B,Transcriptomic,M2,M2,No,1,0.467,0.0,0.3496,0.0312,Expr:Downregulated,Glatt 2013
+PTTG1IP,PTTG1IP,Epigenomic,M2,M2,No,1,0.457,0.0,0.3496,0.0312,Meth:Hypomethylated,Hammamieh 2017
+RPL10A,RPL10A,Transcriptomic,M2,M2,No,6,4.564,0.0154,0.3873,0.0999,Expr:Downregulated,Glatt 2013; Tylee 2015
+RPL14,RPL14,Epigenomic,M2,M2,No,4,3.639,0.0005,0.3185,0.0409,Meth:Hypermethylated,Mehta 2018
+RPL39,RPL39,Transcriptomic,M2,M2,No,3,2.994,0.0,0.3135,0.0334,Expr:Downregulated,Glatt 2013
+SENP7,SENP7,Both,M2,M2,No,1,0.459,0.0,0.3496,0.0312,Expr:Downregulated; Meth:Hypomethylated,Montalvo-Ortiz 2022
+ZNF644,ZNF644,Transcriptomic,M2,M2,No,1,0.825,0.0,0.3496,0.0312,Expr:Upregulated,Rusch 2019
+BDNF,BDNF,Both,M3,M3,No,4,2.259,0.0133,0.3854,0.0714,Expr:Downregulated; Meth:Hypermethylated; Meth:Hypomethylated,Hammamieh 2017; Logue 2015; Voisey 2019
+GATA3,GATA3,Epigenomic,M3,M3,No,3,2.531,0.0241,0.3624,0.0624,Meth:Hypomethylated,Hammamieh 2017
+IGF1R,IGF1R,Transcriptomic,M3,M3,No,7,4.951,0.0576,0.4051,0.1031,Expr:Downregulated,Guardado 2015
+IL10RB,IL10RB,Transcriptomic,M3,M3,No,2,1.428,0.0,0.3015,0.0434,Expr:Upregulated,Hollifield 2013
+IL23A,IL23A,Transcriptomic,M3,M3,No,5,3.097,0.0031,0.3264,0.0937,Expr:Upregulated,Bam 2017
+IL4R,IL4R,Transcriptomic,M3,M3,No,5,4.056,0.0008,0.342,0.12,Expr:Upregulated,Hollifield 2013
+JAK2,JAK2,Transcriptomic,M3,M3,No,10,8.694,0.0313,0.3835,0.1689,Expr:Upregulated,Bam 2017
+KL,KL,Epigenomic,M3,M3,No,1,0.9,0.0,0.2894,0.0124,Meth:Methylation altered (context-dependent),Wolf 2020
+LHX1,LHX1,Epigenomic,M3,M3,No,1,0.75,0.0,0.2669,0.0075,Meth:Hypermethylated,Hammamieh 2017
+MET,MET,Epigenomic,M3,M3,No,3,2.216,0.001,0.3173,0.0368,Meth:Hypermethylated,Hammamieh 2017
+PDGFB,PDGFB,Epigenomic,M3,M3,No,4,2.704,0.0021,0.3391,0.0654,Meth:Hypermethylated,Hammamieh 2017
+STAT1,STAT1,Transcriptomic,M3,M3,No,11,8.143,0.0488,0.4247,0.2343,Expr:Upregulated,Bam 2017
+STAT4,STAT4,Transcriptomic,M3,M3,No,6,4.559,0.0132,0.3835,0.1266,Expr:Upregulated,Bam 2016
+TBX21,TBX21,Transcriptomic,M3,M3,No,6,4.206,0.0069,0.393,0.1559,Expr:Upregulated,Bam 2017
+ALOX15,ALOX15,Epigenomic,M4,M4,No,5,3.277,0.0228,0.3147,0.0387,Meth:Hypomethylated,Crombach 2024
+AP2B1,AP2B1,Epigenomic,M4,M4,No,4,2.214,0.0712,0.401,0.0699,Meth:Hypomethylated,Montalvo-Ortiz 2022
+CYP2C8,CYP2C8,Transcriptomic,M4,M4,No,7,4.62,0.0665,0.3264,0.0226,Expr:Downregulated,Boscarino 2018
+GSTM1,GSTM1,Transcriptomic,M4,M4,No,2,1.651,0.0,0.2476,0.0031,Expr:Downregulated,Tylee 2015
+GSTM2,GSTM2,Transcriptomic,M4,M4,No,2,1.651,0.0,0.2476,0.0031,Expr:Downregulated,Tylee 2015
+PLA2G1B,PLA2G1B,Epigenomic,M4,M4,No,2,1.309,0.0,0.2599,0.0074,Meth:Hypermethylated,Crombach 2024
+PLA2G4A,PLA2G4A,Epigenomic,M4,M4,No,4,2.218,0.0537,0.3816,0.0518,Meth:Hypermethylated,Crombach 2024
+PLA2G4B,PLA2G4B,Epigenomic,M4,M4,No,3,1.751,0.0,0.2904,0.0136,Meth:Hypomethylated,Crombach 2024
+VPS41,VPS41,Epigenomic,M4,M4,No,1,0.736,0.0,0.2873,0.0084,Meth:Hypermethylated,Mehta 2018
+CCL4,CCL4,Transcriptomic,M5,M5,No,6,3.193,0.0015,0.3559,0.1523,Expr:Upregulated,Guardado 2015
+CXCL3,CXCL3,Transcriptomic,M5,M5,No,4,2.405,0.0,0.3098,0.1033,Expr:Upregulated,Bam 2016
+CXCL8,CXCL8,Transcriptomic,M5,M5,No,9,5.679,0.0337,0.397,0.2175,Expr:Downregulated,Bam 2016
+F2R,F2R,Transcriptomic,M5,M5,No,1,0.65,0.0,0.2852,0.0262,Expr:Downregulated,Tylee 2015
+IL13,IL13,Transcriptomic,M5,M5,No,10,5.674,0.0375,0.401,0.2262,Expr:Downregulated,Guardado 2015
+IL18,IL18,Epigenomic,M5,M5,No,6,2.909,0.0002,0.3607,0.1655,Meth:Hypermethylated,Rusiecki 2013
+IL1B,IL1B,Transcriptomic,M5,M5,No,8,5.015,0.0096,0.395,0.2147,Expr:Upregulated,Guardado 2015
+IL6,IL6,Transcriptomic,M5,M5,No,13,8.511,0.0534,0.4093,0.2734,Expr:Upregulated,Guardado 2015
+TNF,TNF,Transcriptomic,M5,M5,Yes,12,7.427,0.0913,0.4788,0.2905,Expr:Upregulated,Guardado 2015
+TGFB1,TGFB1,Transcriptomic,M6,Other (<4 genes),No,5,3.146,0.0515,0.3816,0.0899,Expr:Upregulated,Bam 2017
+TGFB2,TGFB2,Transcriptomic,M6,Other (<4 genes),No,2,1.886,0.0,0.2782,0.0123,Expr:Upregulated,Bam 2017
+TGFB3,TGFB3,Transcriptomic,M6,Other (<4 genes),No,2,1.804,0.0,0.2782,0.0123,Expr:Upregulated,Bam 2017
+PSPH,PSPH,Transcriptomic,M7,Other (<4 genes),No,1,0.81,0.0,,0.0,Expr:Downregulated,Tylee 2015
+SPTLC1,SPTLC1,Epigenomic,M7,Other (<4 genes),No,1,0.81,0.0,,0.0,Meth:Hypermethylated,Mehta 2018
